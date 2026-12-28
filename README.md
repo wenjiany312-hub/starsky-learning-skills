@@ -2,7 +2,7 @@
 
 把一篇文章变成一次能验证、能复用的小实验。这里分享我自己写的中文学习 Skill 和空白记录卡。
 
-[学习专区](https://starskyai.cc/learn) · [我从土豆姐的 pstack 学到了什么](https://starskyai.cc/learn/pstack) · [阅读 Skill](skills/learn-to-apply/SKILL.md) · [复用卡](复用卡模板.md)
+[学习专区](https://starskyai.cc/learn) · [我从土豆姐的 pstack 学到了什么](https://starskyai.cc/learn/pstack) · [阅读 Skill](skills/learn-to-apply/SKILL.md) · [复用卡](learning-card.md)
 
 ## 这个 Skill 会交付什么
 
